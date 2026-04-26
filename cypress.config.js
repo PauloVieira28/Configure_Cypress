@@ -6,4 +6,12 @@ module.exports = defineConfig({
       // implement node event listeners here
     },
   },
+  reporter:'mochawesome',
+  reeporterOptions: {
+    reportDir: 'cypress/relatorio',
+    overwhrite: true,
+    html: true,
+    JSON: false,
+    timestamp: 'ddmmyyyy_HHMMss'
+  }
 });
